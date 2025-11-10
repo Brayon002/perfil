@@ -1,24 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt-br"
-<head>
+<html lang="pt-br">
+
+</html>
 <meta charset="UTF-8">
-<meta nome="viewport" content="width=device-width, inicial-scale=1.0"
+<meta nome="viewport" content="width=device-width, inicial-scale=1.0">
 <title>Site Perfil</title>
 <link rel="stylesheet" href="style.css">
-<link rel="icon" type="image/png" href="favicon.svg"
+<link rel="icon" type="image/png" href="favicon.svg">
 </head>
+
 <body>
 
     <div class="profile">
-<img src="foto.jpg" alt="Profile Picture">
+        <img src="foto.jpg" alt="Profile Picture">
 
-<h1> Brayon Passos da Silva Araujo</h1>
-<h2>Dev SENAI</h2>
-<p>Bem Vindo! a minha pagina</p>
-<div class="link">
-    <a href="#" class="btn">Instagram</a> 
-    <a href="#" class="btn">TikTok</a>
-</div>
+        <h1> Brayon Passos da Silva Araujo</h1>
+        <h2>Dev SENAI</h2>
+        <p>Bem Vindo! a minha pagina</p>
+
+        <div class="links">
+            <a href="#" class="btn">Instagram</a>
+                <a href="#" class="btn">TikTok</a>
+                    <button class="btn" onclick="mostrarMensagem()">Clique aqui</button>
+                    <p id="mensagem"></p>
+        </div>
+    </div>
+    <script>
+        function mostrarMensagem() {
+            document.getElementById("mensagem").innerText = "Olá, você clicou no botão!";
+        }
+    </script>
     </div>
 </body>
+
 </html>
